@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<sitemesh>
+
+    <!-- Thư mục chứa decorator -->
+    <decorator-prefix>/WEB-INF/decorators/</decorator-prefix>
+
+
+    <!--
+        Tomcat 11:
+        SiteMesh tự chọn cách dispatch phù hợp
+    -->
+    <dispatch-mode>detect</dispatch-mode>
+
+
+    <!-- Không decorate CSS / JS / ảnh -->
+    <mapping
+        path="/assets/*"
+        exclude="true" />
+
+    <mapping
+        path="/image"
+        exclude="true" />
+
+
+    <!-- Decorator mặc định -->
+    <mapping
+        path="/*"
+        decorator="default.jsp" />
+
+</sitemesh>
