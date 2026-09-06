@@ -28,7 +28,7 @@ public class EmailUtil {
      * Email Gmail của bạn
      */
     private static final String FROM_EMAIL =
-            "ngocduongvo6@gmail.com";
+            "email";
 
     /*
      * App Password của Gmail
@@ -36,7 +36,7 @@ public class EmailUtil {
      *
      */
     private static final String APP_PASSWORD =
-            "kvwf cfzn ynrh gjli";
+            "em xoá để bảo mật thông tin cá nhân ";
 
     private EmailUtil() {
     }
